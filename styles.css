@@ -53,7 +53,7 @@ a:hover {
 }
 
 .top-nav-container {
-    max-width: 1120px;
+    max-width: 1200px;
     margin: 0 auto;
     padding: 14px 20px;
     display: flex;
@@ -109,12 +109,12 @@ a:hover {
 
 /* Layout */
 .main-container {
-    max-width: 1120px;
+    max-width: 1200px;
     margin: 28px auto 40px;
     padding: 0 20px;
     display: grid;
-    grid-template-columns: 260px 1fr;
-    gap: 28px;
+    grid-template-columns: 232px 1fr;
+    gap: 26px;
     align-items: start;
     font-family: var(--font-serif);
 }
@@ -133,7 +133,7 @@ a:hover {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 14px;
-    padding: 24px;
+    padding: 22px;
     box-shadow: var(--shadow);
     text-align: center;
 }
