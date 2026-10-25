@@ -207,6 +207,56 @@ a:hover {
     border-top: 1px dashed var(--border);
 }
 
+/* Sidebar film: adapted from IntoTwilight/YixuanZhang.github.io. */
+.season-note { width: 172px; max-width: 100%; margin: 22px auto 0; }
+.season-note svg { display: block; width: 100%; height: auto; overflow: visible; }
+.film-toggle { display: block; width: 100%; margin: 0; padding: 0; border: 0; border-radius: 6px; background: transparent; cursor: pointer; appearance: none; -webkit-tap-highlight-color: transparent; }
+.film-toggle:focus-visible { outline: 2px solid #3182ce; outline-offset: 4px; }
+.film-toggle:disabled { cursor: default; opacity: 1; }
+.film-play-symbol { display: none; }
+.film-toggle[data-paused="true"] .film-pause-symbol { display: none; }
+.film-toggle[data-paused="true"] .film-play-symbol { display: block; }
+.film-toggle[data-paused="true"] svg * { animation-play-state: paused !important; }
+.film-sky-glow { animation: film-sky-breathe 14s ease-in-out infinite; }
+.film-cloud { transform-box: view-box; }
+.film-cloud-near { animation: film-cloud-drift 36s linear -8s infinite; }
+.film-cloud-far { animation: film-cloud-drift 46s linear -29s infinite; }
+.film-cloud-edge { animation: film-cloud-drift 52s linear -15s infinite; }
+.film-autumn-leaf { transform-box: view-box; transform-origin: 38px 46px; transition: transform .55s ease; }
+.season-note:hover .film-autumn-leaf, .film-toggle:focus-visible .film-autumn-leaf { transform: rotate(12deg) translateY(1px); }
+.film-chick { transform-box: view-box; transform-origin: 66px 68px; animation: film-chick-hop 4.4s ease-in-out infinite; }
+.film-chick-shadow { transform-box: fill-box; transform-origin: center; animation: film-chick-shadow 4.4s ease-in-out infinite; }
+.film-chick-wing { transform-box: view-box; transform-origin: 59px 54px; animation: film-wing-flutter 4.4s ease-in-out infinite; }
+.film-chick-eye { transform-box: fill-box; transform-origin: center; animation: film-blink 5.3s linear -2s infinite; }
+.film-puppy-tail { transform-box: view-box; transform-origin: 126px 60px; animation: film-tail-wag 1.05s ease-in-out infinite; }
+.film-puppy-body { transform-box: view-box; transform-origin: 114px 68px; animation: film-puppy-breathe 3.8s ease-in-out infinite; }
+.film-puppy-head { transform-box: view-box; transform-origin: 113px 54px; animation: film-head-tilt 7.2s ease-in-out infinite; }
+.film-puppy-eyes { transform-box: fill-box; transform-origin: center; animation: film-blink 5.8s linear infinite; }
+@keyframes film-sky-breathe { 0%,100% { opacity: .08; } 50% { opacity: .28; } }
+@keyframes film-cloud-drift { from { transform: translateX(-180px); } to { transform: translateX(0); } }
+@keyframes film-chick-hop {
+    0%,26%,48%,100% { transform: translateY(0) scale(1); }
+    31% { transform: translateY(.6px) scale(1.04,.95); }
+    37% { transform: translateY(-3px) scale(.98,1.03); }
+    43% { transform: translateY(.5px) scale(1.035,.96); }
+}
+@keyframes film-chick-shadow { 0%,26%,48%,100% { transform: scaleX(1); opacity: .23; } 37% { transform: scaleX(.75); opacity: .15; } }
+@keyframes film-wing-flutter { 0%,27%,49%,100% { transform: rotate(0); } 33%,41% { transform: rotate(-22deg); } 37%,45% { transform: rotate(8deg); } }
+@keyframes film-blink { 0%,45%,49%,100% { transform: scaleY(1); } 47% { transform: scaleY(.12); } }
+@keyframes film-tail-wag { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+@keyframes film-puppy-breathe { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(1.025); } }
+@keyframes film-head-tilt { 0%,18%,100% { transform: rotate(0); } 32%,49% { transform: rotate(-5deg); } 66%,78% { transform: rotate(3deg); } }
+
+@media (max-width: 720px) {
+    .season-note { width: 146px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .season-note svg * { animation: none !important; transition: none !important; }
+    .season-note .film-pause-symbol,
+    .season-note .film-play-symbol { display: none !important; }
+}
+
 /* Sections */
 .section {
     padding: 18px 0 26px;
