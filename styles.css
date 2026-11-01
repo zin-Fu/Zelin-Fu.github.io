@@ -422,6 +422,47 @@ a:hover {
 }
 
 /* Publications */
+.publication-year-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0 18px;
+}
+
+.publication-year-button {
+    min-width: 64px;
+    min-height: 40px;
+    padding: 6px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.publication-year-button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.publication-year-button[aria-pressed="true"] {
+    border-color: #cbd5f5;
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.publication-year-button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.publication[hidden] {
+    display: none;
+}
+
 .publication {
     border: 1px solid var(--border);
     border-radius: 12px;

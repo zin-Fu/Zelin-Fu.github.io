@@ -45,8 +45,32 @@ function initSidebarFilm() {
     updateMotionPreference();
 }
 
+function initPublicationYearFilter() {
+    const section = document.querySelector('#publications');
+    if (!section) return;
+    const buttons = section.querySelectorAll('.publication-year-button');
+    const publications = section.querySelectorAll('.publication[data-year]');
+    if (!buttons.length || !publications.length) return;
+
+    const selectYear = (year) => {
+        buttons.forEach((button) => {
+            button.setAttribute('aria-pressed', String(button.dataset.year === year));
+        });
+        publications.forEach((publication) => {
+            publication.hidden = publication.dataset.year !== year;
+        });
+    };
+
+    buttons.forEach((button) => {
+        button.addEventListener('click', () => selectYear(button.dataset.year));
+    });
+    const selected = section.querySelector('.publication-year-button[aria-pressed="true"]') || buttons[0];
+    selectYear(selected.dataset.year);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initNavToggle();
     initSmoothScroll();
     initSidebarFilm();
+    initPublicationYearFilter();
 });
