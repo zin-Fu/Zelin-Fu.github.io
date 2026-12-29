@@ -1146,17 +1146,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #news li>strong:first-child,.education-time,.internship-time,.publication-venue{font-variant-numeric:tabular-nums;}
 body,.main-container{font-family:'Google Sans',Arial,sans-serif;}
 
-/* Extend the existing layout with the palette of the mark. */
-:root {
-    --sky: #0096ff;
-    --sun: #ffda12;
-    --heading-ink: #133860;
-    --bg: #f4faff;
-    --border: #dbeefb;
-    --accent: #0072e3;
-    --accent-soft: #e4f5ff;
-    --shadow: 0 4px 16px rgba(29, 139, 221, .05);
-}
+/* The blue and yellow are confined to the SVG. */
 .top-nav-brand {
     --mark: 34px;
     position: relative;
@@ -1173,29 +1163,6 @@ body,.main-container{font-family:'Google Sans',Arial,sans-serif;}
     aspect-ratio: 1;
     background: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiB2aWV3Qm94PSIwIDAgNDAgNDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbGxlZGJ5PSJ0aXRsZSI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+WiDCtyBXaWRlLUV5ZWQgV2FuZGVyZXI8L3RpdGxlPgogIDxwYXRoIGZpbGw9IiMyMDdGRkYiIGQ9Ik0yLjMgMTJRNCA0IDEyLjggNEgzNy4zTDM1LjYgMTEuOCAyLjcgMzYgNC40IDI3LjIgMjUuMDYgMTJaIi8+CiAgPHBhdGggZmlsbD0iIzQ4QUFGRiIgZD0iTTIuMyAxMlE0IDQgMTIuOCA0SDM3LjNMMTIgMTJaIi8+CiAgPHBhdGggZmlsbD0iIzEwNURERSIgZD0iTTEyIDEyIDM3LjMgNCAyNS4wNiAxMloiLz4KICA8cGF0aCBmaWxsPSIjRkZDQzE5IiBkPSJNOC4wNSAzNiAxOC45MyAyOEgyN1EzMy4yIDI4IDM3LjcgMjYuMSAzNi4yIDM2IDI2LjUgMzZaIi8+Cjwvc3ZnPgo=") center / contain no-repeat;
 }
-.top-nav-brand, .sidebar-name, .publication-title, .internship-org {
-    color: var(--heading-ink);
-}
-.top-nav-links a, .sidebar-tagline, .section h3, .section#about a,
-.education-degree, .internship-role, .pub-link { color: var(--accent); }
-.section#about a { text-decoration-color: #86caff; }
-.section#about .about-highlight, .section#about .about-highlight a { color: var(--accent) !important; }
-.section#about a:hover, .top-nav-links a:hover, a:hover {
-    color: #0648ab;
-    text-decoration-color: currentColor;
-}
-.section h2 { color: #0769c6; }
-.section h2::after { background: var(--sun); height: 3px; }
-.contact-svg { color: var(--sky); }
-.sidebar-tagline::before, .sidebar-tagline::after { background: var(--sun); }
-#news li::marker { color: var(--sky); }
-.publication-year-button[aria-pressed="true"] {
-    background: var(--accent);
-    color: #fff;
-    border-color: var(--accent);
-}
-.publication-venue { background: #fff194; color: var(--heading-ink); }
-::selection { background: #fff194; color: var(--heading-ink); }
 
 /* Fit the original navigation around the letter mark. */
 @media (max-width: 1080px) {
