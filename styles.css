@@ -138,6 +138,26 @@ a:hover {
     text-align: center;
 }
 
+.sidebar-profile { position: relative; }
+
+/* Anchor the wings to the hat, leaving the original photo and its flow intact. */
+.hat-chick {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: visible;
+    filter: drop-shadow(0 1px 1px rgb(80 43 14 / 18%));
+}
+
+.chick-head { transform-origin: 56px 78px; }
+.chick-face { transform-origin: 56px 54px; }
+.chick-eyes { transform-origin: 56px 52px; }
+.chick-wing-left { transform-origin: 28px 74px; }
+.chick-wing-right { transform-origin: 84px 75px; }
+.chick-notice { transform-origin: 91px 35px; }
+.chick-heart { transform-origin: 102px 27px; }
+
 .sidebar-profile img {
     width: 120px;
     height: 120px;
