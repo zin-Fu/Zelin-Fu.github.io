@@ -158,6 +158,34 @@ a:hover {
 .chick-notice { transform-origin: 91px 35px; }
 .chick-heart { transform-origin: 102px 27px; }
 
+.hat-chick[data-away] { visibility: hidden; }
+.sidebar-profile img[role="button"] { cursor: pointer; }
+.sidebar-profile img[role="button"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* Foot level is (56,104) in the drawing. Keep every link underneath usable. */
+.roaming-chick {
+    display: none;
+    position: fixed;
+    z-index: 101;
+    left: -23px;
+    top: -42.714px;
+    pointer-events: none;
+    overflow: visible;
+    transform-origin: 50% 92.857%;
+    user-select: none;
+    filter: drop-shadow(0 1px 1px rgb(80 43 14 / 12%));
+}
+.roaming-chick[data-phase] { display: block; }
+.roam-eye { transform-origin: 78px 51px; animation: wandering-blink 3.6s ease-in-out infinite; }
+@keyframes wandering-blink {
+    0%, 43%, 48%, 100% { transform: scaleY(1); }
+    45.5% { transform: scaleY(.09); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .roaming-chick[data-phase] { display: none; }
+    .hat-chick[data-away] { visibility: visible; }
+}
+
 .sidebar-profile img {
     width: 120px;
     height: 120px;
