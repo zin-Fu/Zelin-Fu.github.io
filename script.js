@@ -298,7 +298,7 @@ function initChickWalk(home, idle) {
     }
     function arm() {
         clearTimeout(timer);
-        if (!trip && !document.hidden && !reduced.matches) timer = setTimeout(depart, rand(40000, 90000));
+        if (!trip && !document.hidden && !reduced.matches) timer = setTimeout(depart, 10000);
     }
     function settle(affection) {
         cancelAnimationFrame(frame);
